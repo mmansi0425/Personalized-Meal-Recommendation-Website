@@ -1,0 +1,36 @@
+h1{
+    text-align: center;
+    list-style-position: inside;
+    padding: 20px;
+    font-size: 50px;
+    color: rgba(169, 55, 2, 0.925); 
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-style: normal;
+    margin: auto;
+    width: fit-content;
+    
+    
+}
+
+
+ol{
+    text-align: center;
+    list-style-position: inside;
+    padding: 20px;
+    font-size: large;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-style: normal;
+    border: 5px solid, rgba(93, 125, 88);
+    border-radius: 30px;
+    margin: auto;
+    background-color: rgb(255, 215, 167);
+    width: fit-content;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    
+    
+    
+}
+
+body{
+    background-color: rgb(245, 194, 142);
+}

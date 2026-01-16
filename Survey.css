@@ -1,0 +1,40 @@
+h1{
+    text-align: center;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-decoration: underline;
+    text-decoration-color: rgb(93, 125, 88);
+    text-decoration-thickness: 9px;
+    text-decoration-skip-ink: none;
+    color: rgba(169, 55, 2, 0.925);
+    
+
+}
+
+p{
+    text-align: center;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: rgba(169, 55, 2, 0.925);
+    background-color: rgb(255, 215, 167);
+    padding: 1em;
+}
+
+body{
+    background-color: rgb(245, 194, 142);
+}
+
+.body{
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-align: cen;
+}
+
+.survtitle{
+    font-size: 55px;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-decoration: underline;
+    text-decoration-color: rgb(93, 125, 88);
+    text-decoration-thickness: 9px;
+    color: rgba(169, 55, 2, 0.925);
+    text-decoration-skip-ink: none;
+    margin: 0 auto;
+    
+}
